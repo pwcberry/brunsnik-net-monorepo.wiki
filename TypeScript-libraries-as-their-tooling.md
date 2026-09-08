@@ -57,7 +57,7 @@ Below is the **Top 50** (ranked by stars from the retrieved ordering, excluding 
 | 49 | [yarnpkg/berry](https://github.com/yarnpkg/berry) | ~7k | workspace tooling, build/test/lint, CI | Yes |
 | 50 | [microsoft/fluentui](https://github.com/microsoft/fluentui) | ~18k | large monorepo, build/test/lint/release CI | Yes |
 
-### Notes
+## Notes
 
 - I used the live GitHub search result set as the ranked base, then filtered for **TypeScript libraries/framework/tooling repos** and excluded clearly non-library repositories.
 - Because star counts are dynamic and some inserted repos came from known high-star TS libraries outside the first noisy page, a few rows use approximate stars (`~`) where exact count needs a second verification pass.
